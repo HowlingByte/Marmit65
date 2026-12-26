@@ -1,0 +1,2 @@
+# Bottle templates: GitHub detects .tpl files as Go Template by default
+*.tpl linguist-language=HTML
