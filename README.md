@@ -68,6 +68,12 @@ pip install -r requirements.txt
 Decompress the archive into a directory. Make sure you have the requirements installed.
 Run this `main.py` and open a web browser. Connect to [localhost:8080](http://localhost:8080/), and you're ready to go!
 
+### GitHub Pages
+The website is also available as a static website. On every push to `development`, a GitHub Action generates the pages with `build_static.py` and publishes them on GitHub Pages. To generate them in the `_site` directory yourself:
+```sh
+python build_static.py
+```
+
 ## 🤝 Contributing
 We are open to any suggestions, so don't hesitate to contact us. We are not responsible for any problems that may appear.
 
